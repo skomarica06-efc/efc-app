@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Esbjerg Fightcenter",
-    "slug": "esbjerg-fightcenter",
+    "slug": "efc-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -57,6 +57,7 @@
       "eas": {
         "projectId": "d979ad23-e74a-4e5d-8ee6-099191cdfcdf"
       }
-    }
+    },
+    "owner": "efcesbjerg"
   }
 }
