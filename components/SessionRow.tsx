@@ -10,6 +10,7 @@ import { Bar, tap } from './ui';
 export function statusLabel(st: Status): { text: string; color: string } {
   switch (st.kind) {
     case 'aftale': return { text: 'Efter aftale', color: C.muted };
+    case 'cancelled': return { text: 'Aflyst', color: C.redText };
     case 'done': return { text: 'Afsluttet', color: C.muted };
     case 'notOpen': return { text: `Åbner ${fmtDay(st.opensAt).toLowerCase()} kl. ${fmtTime(st.opensAt)}`, color: C.muted };
     case 'open': return { text: `${st.spotsLeft} ledige pladser`, color: st.spotsLeft <= 5 ? C.amber : C.green };
@@ -20,8 +21,10 @@ export function statusLabel(st: Status): { text: string; color: string } {
 }
 
 export default function SessionRow({ o, showDay }: { o: Occurrence; showDay?: boolean }) {
-  const { status } = useBooking();
-  const st = status(o);
+  const { status, myBookings } = useBooking();
+  // På børnehold vises forælderens status for det første barn, der er booket
+  const childBooking = o.session.hold === 'boern' ? myBookings.find((b) => b.o.key === o.key && b.childId) : undefined;
+  const st = status(o, childBooking?.childId ?? null);
   const lab = statusLabel(st);
   const h = holdById(o.session.hold);
   const mine = st.kind === 'mine' || st.kind === 'mineWait';
@@ -30,7 +33,7 @@ export default function SessionRow({ o, showDay }: { o: Occurrence; showDay?: bo
       accessibilityRole="button"
       accessibilityLabel={`${o.session.title}, ${fmtDay(o.start)} ${fmtTime(o.start)}, ${lab.text}`}
       onPress={() => { tap(); router.push(`/traening/${o.key}`); }}
-      style={({ pressed }) => [r.row, mine && r.rowMine, st.kind === 'done' && { opacity: 0.45 }, pressed && { backgroundColor: C.surface2 }]}
+      style={({ pressed }) => [r.row, mine && r.rowMine, (st.kind === 'done' || st.kind === 'cancelled') && { opacity: 0.45 }, pressed && { backgroundColor: C.surface2 }]}
     >
       <View style={r.time}>
         {showDay ? <Text style={r.day}>{fmtDay(o.start)}</Text> : null}

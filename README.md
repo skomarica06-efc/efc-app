@@ -31,3 +31,12 @@ prøvetrænere kan booke i 7 dage. Standard 30 pladser pr. hold er en antagelse.
 ## Status
 
 Prototype. Login og bookinger gemmes lokalt på telefonen, indtil backend (Supabase) er sat op.
+
+## Backend (Supabase) og fejlrapportering (Sentry)
+
+- **Supabase-projekt:** `rovjwukgbwtcrniuehid` (EU, Irland). Tabeller: `profiles`, `class_templates`, `bookings`, `children`, `class_cancellations`, `late_cancellations`, `push_tokens`, `admin_emails`.
+- Alle booking-regler ligger i databasefunktioner: `book_class`, `cancel_booking`, `my_bookings`, `class_status`, `class_participants`, `cancel_class`, `set_role`, `delete_my_account`.
+- `class_templates.key` = `"<ugedag>-<start>-<hold>"` og skal passe med `data/schedule.json`. Ændres skemaet på hjemmesiden, skal tabellen og appens kopi opdateres.
+- Nye brugere bliver prøvetræner (7 dage). E-mails i `admin_emails` bliver admin automatisk.
+- Børn bookes af forælderen (`children` + `bookings.child_id`). Kun børnehold kan bookes for børn.
+- **Sentry:** org `esbjerg-fight-center`, projekt `efc-app` (EU). Upload af source maps er slået fra, indtil der ligger et `SENTRY_AUTH_TOKEN` som hemmelighed i EAS.

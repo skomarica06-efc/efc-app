@@ -14,7 +14,9 @@ export type Traener = (typeof traenereData)[number];
 export type Nyhed = (typeof nyhederData)[number];
 
 export const DAYS: string[] = schedule.days;
-export const sessions = (schedule.sessions as Session[]).map((s, id) => ({ ...s, id }));
+// id = nøglen i databasen (class_templates.key), fx "1-18.30-mma"
+export const sessions = (schedule.sessions as Session[]).map((s) => ({ ...s, id: `${s.day}-${s.start}-${s.hold}` }));
+const sById = new Map(sessions.map((s) => [s.id, s]));
 export type SessionWithId = (typeof sessions)[number];
 export const hold = holdData as Hold[];
 export const traenere = traenereData as Traener[];
@@ -36,9 +38,9 @@ export const sessionsForTrainer = (id: string) => sessions.filter((s) => s.coach
 // ---- Booking-regler (aftalt 22/12-2026) ----
 export const RULES = {
   opensHoursBefore: 72, // booking åbner 72 timer før
-  cancelHoursBefore: 2, // afmelding senest 2 timer før, så pladsen kan gå til ventelisten
+  cancelHoursBefore: 2, // afmelding under 2 timer før er tilladt, men vises som sen afmelding for træneren
   trialDays: 7, // prøvetrænere kan booke i 1 uge
-  defaultCapacity: 30, // ANTAGELSE: standard 30 pladser – bestyrelsen sætter antal pr. hold
+  defaultCapacity: 30, // Aftalt: 30 pr. hold til en start. Det rigtige tal ligger i databasen pr. hold.
 };
 
 // Ét konkret træningspas på en bestemt dato
@@ -48,7 +50,7 @@ const atTime = (date: Date, hhmm: string) => {
   const [h, m] = hhmm.split('.').map(Number);
   const d = new Date(date); d.setHours(h, m, 0, 0); return d;
 };
-const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 // JS: 0 = søndag. Skemaet: 0 = mandag.
 export const schedIndex = (d: Date) => (d.getDay() + 6) % 7;
 
@@ -61,8 +63,8 @@ export function occurrencesOn(date: Date): Occurrence[] {
 }
 
 export function occurrenceByKey(key: string): Occurrence | undefined {
-  const [idStr, date] = key.split('_');
-  const s = sessions[Number(idStr)];
+  const [id, date] = key.split('_');
+  const s = sById.get(id);
   if (!s || !date) return;
   const [y, mo, da] = date.split('-').map(Number);
   const d = new Date(y, mo - 1, da);

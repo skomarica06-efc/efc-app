@@ -8,16 +8,15 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import SessionRow from '../../../components/SessionRow';
 import { Button, Card, Eyebrow, H2, Logo, P, tap, Wrap } from '../../../components/ui';
 import { useBooking } from '../../../lib/booking';
-import { fmtDate, holdById, nyheder, occurrenceByKey, upcoming } from '../../../lib/data';
+import { fmtDate, holdById, nyheder, upcoming } from '../../../lib/data';
 import { C, F } from '../../../lib/theme';
 
 export default function Home() {
   const insets = useSafeAreaInsets();
-  const { user, bookings, favorites, trialDaysLeft } = useBooking();
-  const now = new Date();
-  const mine = useMemo(() => Object.keys(bookings).map(occurrenceByKey).filter((o): o is NonNullable<typeof o> => !!o && o.end > now).sort((a, b) => +a.start - +b.start), [bookings]);
+  const { user, myBookings, favorites, trialDaysLeft } = useBooking();
+  const mine = useMemo(() => { const seen = new Set<string>(); return myBookings.map((b) => b.o).filter((o) => (seen.has(o.key) ? false : (seen.add(o.key), true))); }, [myBookings]);
   const today = useMemo(() => upcoming(1), []);
-  const favNext = useMemo(() => upcoming(7).filter((o) => favorites.includes(o.session.hold) && !bookings[o.key]).slice(0, 3), [favorites, bookings]);
+  const favNext = useMemo(() => upcoming(7).filter((o) => favorites.includes(o.session.hold) && !mine.some((m) => m.key === o.key)).slice(0, 3), [favorites, mine]);
   const trial = trialDaysLeft();
   const first = user?.name.split(' ')[0];
 

@@ -36,7 +36,15 @@
         }
       ],
       "expo-font",
-      "expo-image"
+      "expo-image",
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://de.sentry.io/",
+          "organization": "esbjerg-fight-center",
+          "project": "efc-app"
+        }
+      ]
     ],
     "scheme": "efc",
     "backgroundColor": "#070707",
