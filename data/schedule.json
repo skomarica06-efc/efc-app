@@ -1,0 +1,42 @@
+{
+  "_info": "Træningsskemaet. Ét pas pr. linje. 'hold' skal matche et id i hold.json. 'coaches' er trænernes id fra traenere.json (eller et navn, hvis træneren ikke har en profil endnu). 'note' vises under tiden. level: alle = begyndervenligt, oevede = for øvede, aftale = kun efter aftale med træner. age: born36, junior, voksne.",
+  "days": ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag", "Søndag"],
+  "sessions": [
+    { "day": 0, "start": "12.30", "end": "14.00", "title": "Muay Thai – Early Fighters", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["jeff-tofte"] },
+    { "day": 0, "start": "16.30", "end": "18.00", "title": "Kvindehold", "hold": "kvinder", "age": "voksne", "level": "alle", "coaches": ["elin-lauvik-mathiasen"] },
+    { "day": 0, "start": "16.30", "end": "18.00", "title": "Open Mat", "hold": "kamp", "age": "voksne", "level": "oevede", "coaches": ["elin-lauvik-mathiasen"] },
+    { "day": 0, "start": "18.00", "end": "19.30", "title": "Muay Thai", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["mikkel-emil"] },
+    { "day": 0, "start": "19.30", "end": "21.00", "title": "MMA", "hold": "mma", "age": "voksne", "level": "alle", "coaches": ["mikkel-emil"] },
+
+    { "day": 1, "start": "06.00", "end": "07.30", "title": "Open Mat", "hold": "kamp", "age": "voksne", "level": "oevede", "coaches": ["Emil Havbo"] },
+    { "day": 1, "start": "10.00", "end": "11.30", "title": "Cardio & Pads", "hold": "kondition", "age": "voksne", "level": "alle", "coaches": ["mikkel-emil"] },
+    { "day": 1, "start": "16.00", "end": "17.00", "title": "Junior Kickboxing", "hold": "boern", "age": "junior", "level": "alle", "coaches": ["sander", "Babak"] },
+    { "day": 1, "start": "17.00", "end": "18.30", "title": "Muay Thai", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["thor-madsen"] },
+    { "day": 1, "start": "18.30", "end": "20.00", "title": "MMA", "hold": "mma", "age": "voksne", "level": "alle", "coaches": ["danny-lauvik-mathiasen"] },
+    { "day": 1, "start": "20.00", "end": "21.30", "title": "Kamphold", "hold": "kamp", "age": "voksne", "level": "aftale", "coaches": ["danny-lauvik-mathiasen"] },
+
+    { "day": 2, "start": "06.30", "end": "07.45", "title": "Muay Thai – Early Fighters", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["phillip-moeller"] },
+    { "day": 2, "start": "16.15", "end": "18.00", "title": "No-Gi Jiu-Jitsu", "hold": "no-gi-jiu-jitsu", "age": "voksne", "level": "alle", "coaches": ["mads-johan-nielsen", "frederik-jensen"] },
+    { "day": 2, "start": "18.00", "end": "19.30", "title": "Muay Thai", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["dijanis-bulut", "ikbar-wajid"], "note": "Dijanis i ulige uger · Ikbar i lige uger" },
+    { "day": 2, "start": "19.30", "end": "21.30", "title": "MMA / Brydning", "hold": "mma", "also": ["brydning"], "age": "voksne", "level": "alle", "coaches": ["amos-khenglawt", "ali-sadalla"] },
+
+    { "day": 3, "start": "06.30", "end": "07.45", "title": "Muay Thai – Early Fighters", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["phillip-moeller"] },
+    { "day": 3, "start": "17.00", "end": "18.30", "title": "Muay Thai", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["jeff-tofte", "johnny-bilager"], "note": "Jeff i lige uger · Johnny i ulige uger" },
+    { "day": 3, "start": "17.00", "end": "18.30", "title": "Kamphold Boksning", "hold": "kamp", "age": "voksne", "level": "aftale", "coaches": ["Simon"] },
+    { "day": 3, "start": "18.30", "end": "20.00", "title": "MMA", "hold": "mma", "age": "voksne", "level": "alle", "coaches": ["danny-lauvik-mathiasen"] },
+
+    { "day": 4, "start": "14.30", "end": "16.00", "title": "Muay Thai Cardio", "hold": "kondition", "age": "voksne", "level": "alle", "coaches": ["harun-karasu"] },
+    { "day": 4, "start": "16.00", "end": "17.30", "title": "Brydning", "hold": "brydning", "age": "voksne", "level": "alle", "coaches": ["amos-khenglawt", "ali-sadalla"] },
+    { "day": 4, "start": "16.00", "end": "17.30", "title": "Open Mat", "hold": "kamp", "age": "voksne", "level": "oevede", "coaches": ["amos-khenglawt"] },
+
+    { "day": 5, "start": "09.00", "end": "09.45", "title": "Tumlinge 3–6 år", "hold": "boern", "age": "born36", "level": "alle", "coaches": ["danny-lauvik-mathiasen"], "note": "Sammen med mor eller far" },
+    { "day": 5, "start": "10.00", "end": "11.30", "title": "Sparring", "hold": "kamp", "age": "voksne", "level": "oevede", "coaches": ["danny-lauvik-mathiasen"], "note": "Medbring eget sparringsudstyr" },
+    { "day": 5, "start": "14.00", "end": "15.30", "title": "Brydning", "hold": "brydning", "age": "voksne", "level": "alle", "coaches": ["ali-sadalla"] },
+    { "day": 5, "start": "16.30", "end": "18.00", "title": "Open Mat", "hold": "kamp", "age": "voksne", "level": "oevede", "coaches": ["roar-quitzau-olesen"] },
+
+    { "day": 6, "start": "10.30", "end": "11.15", "title": "Junior No-Gi / MMA", "hold": "boern", "age": "junior", "level": "alle", "coaches": ["Sebastian"] },
+    { "day": 6, "start": "11.15", "end": "12.00", "title": "Junior Muay Thai", "hold": "boern", "age": "junior", "level": "alle", "coaches": ["ikbar-wajid", "rasmus-renaa"] },
+    { "day": 6, "start": "12.00", "end": "13.30", "title": "Pads", "hold": "muay-thai", "age": "voksne", "level": "alle", "coaches": ["rasmus-renaa", "ikbar-wajid"] },
+    { "day": 6, "start": "13.30", "end": "15.00", "title": "No-Gi Jiu-Jitsu", "hold": "no-gi-jiu-jitsu", "age": "voksne", "level": "alle", "coaches": ["frederik-jensen"] }
+  ]
+}

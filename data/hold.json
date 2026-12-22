@@ -1,0 +1,163 @@
+[
+  {
+    "id": "mma",
+    "slug": "mma",
+    "name": "MMA",
+    "short": "Stående kamp, clinch og gulvkamp i ét komplet system.",
+    "audience": "Unge og voksne · begyndere og øvede",
+    "level": "Alle niveauer",
+    "image": "/images/hold/mma.webp",
+    "imageHint": "MMA-træning i buret",
+    "seoTitle": "MMA i Esbjerg – træning for begyndere og øvede",
+    "seoDescription": "Træn MMA i Esbjerg Fightcenter: striking, clinch, brydning og gulvkamp. For begyndere og øvede. Første uge er gratis.",
+    "intro": "MMA kombinerer teknikker fra brydning, boksning, kickboxing, muay thai og brasiliansk jiu-jitsu i ét komplet system. På MMA-holdet træner vi både stående kamp, clinch og gulvkamp, så du bliver alsidig, teknisk stærk og i topform.",
+    "body": [
+      "Træningen er bygget op omkring et 25-ugers forløb, hvor du lærer de mest basale, effektive og sammensatte teknikker i striking, clinch, brydning og på gulvet. Forløbet giver dig et solidt fundament og en forståelse for alle sportens aspekter.",
+      "Træningen foregår på et kontrolleret niveau og tilpasses deltagerne, så der er plads og udfordring til både begyndere og øvede."
+    ],
+    "forWho": [
+      "Dig, der vil udfordre dig selv",
+      "Dig, der vil lære effektivt selvforsvar",
+      "Dig, der vil forbedre styrke og kondition",
+      "Dig, der drømmer om at konkurrere"
+    ]
+  },
+  {
+    "id": "muay-thai",
+    "slug": "muay-thai",
+    "name": "Muay Thai / K-1",
+    "short": "Thaiboksning med slag, spark, albuer og knæ.",
+    "audience": "Unge og voksne · begyndere og øvede",
+    "level": "Alle niveauer",
+    "image": "/images/hold/muay-thai.webp",
+    "heroImage": "/images/hold/muay-thai-hero.webp",
+    "imageHint": "Padwork på muay thai-holdet",
+    "seoTitle": "Thaiboksning i Esbjerg – Muay Thai og K-1",
+    "seoDescription": "Muay Thai og K-1 i Esbjerg Fightcenter. Teknik, power og kondition for begyndere og øvede – også morgenhold og pads. Første uge er gratis.",
+    "intro": "Muay Thai er Thailands nationale kampsport, kendt som “The Art of Eight Limbs”, hvor slag, spark, albuer og knæ bruges i både stående kamp og clinch. Vi træner teknik, power, balance og timing, så du bliver en stærk og alsidig striker.",
+    "body": [
+      "Vi arbejder med realistiske situationer og effektive teknikker, der fungerer i sparring. Træningen foregår på et kontrolleret niveau med fokus på sikkerhed, teknik og progression, og øvelserne tilpasses både begyndere og øvede.",
+      "Under muay thai hører også vores Early Fighters-hold om morgenen og middagen samt Pads om søndagen, hvor fokus er på at slå på pads og finpudse kombinationer – med et par lette sparringsrunder til sidst for dem, der vil."
+    ],
+    "forWho": [
+      "Dig, der elsker sved på panden og høj intensitet",
+      "Dig, der er glad for at slå på pads",
+      "Dig, der vil blive en bedre striker",
+      "Dig, der drømmer om at gå kamp"
+    ]
+  },
+  {
+    "id": "no-gi-jiu-jitsu",
+    "slug": "no-gi-jiu-jitsu",
+    "name": "No-Gi Jiu-Jitsu",
+    "short": "Brasiliansk jiu-jitsu uden dragt – kontrol, bevægelse og teknik.",
+    "audience": "Unge og voksne · begyndere og øvede",
+    "level": "Alle niveauer",
+    "image": "/images/hold/no-gi-jiu-jitsu.webp",
+    "imageHint": "Gulvkamp på no-gi-holdet",
+    "seoTitle": "BJJ i Esbjerg – No-Gi Jiu-Jitsu",
+    "seoDescription": "No-Gi brasiliansk jiu-jitsu (BJJ) i Esbjerg Fightcenter. Grappling for begyndere og øvede, med sort bælte i trænerteamet. Første uge er gratis.",
+    "intro": "På No-Gi-holdet træner vi brasiliansk jiu-jitsu uden gi (dragt). Det giver en mere dynamisk, grapplingfokuseret sport, hvor greb i tøjet er erstattet af kropskontrol, underhooks, overhooks og præcist positionelt arbejde.",
+    "body": [
+      "No-Gi Jiu-Jitsu er særligt relevant for MMA, selvforsvar og konkurrence, men er også oplagt for alle, der ønsker effektiv helkropstræning med fokus på teknik og strategi.",
+      "Holdet er åbent for både begyndere og øvede, og træningen tilpasses niveauet, så alle kan udvikle sig."
+    ],
+    "forWho": [
+      "Dig, der vil lære gulvkamp og grappling",
+      "Dig, der træner MMA og vil styrke dit gulvspil",
+      "Dig, der vil have teknisk helkropstræning",
+      "Dig, der vil konkurrere i BJJ"
+    ]
+  },
+  {
+    "id": "brydning",
+    "slug": "brydning",
+    "name": "Brydning",
+    "short": "Nedtagninger, nedtagningsforsvar og kontrol.",
+    "audience": "Unge og voksne · begyndere og øvede",
+    "level": "Alle niveauer",
+    "image": null,
+    "imageHint": "Brydetræning på måtten",
+    "seoTitle": "Brydning i Esbjerg – wrestling for MMA og grappling",
+    "seoDescription": "Brydning i Esbjerg Fightcenter med træner Ali Sadalla, dobbelt arabisk mester. Nedtagninger, clinch og kontrol for begyndere og øvede.",
+    "intro": "Brydning er en fysisk krævende og teknisk kampsport, hvor styrke, balance, eksplosivitet og kropskontrol kombineres med effektive nedtagninger og kontrol af modstanderen.",
+    "body": [
+      "Vi arbejder med grundlæggende og avancerede brydeteknikker, så du får et solidt fundament i både offensiv og defensiv brydning: nedtagninger, nedtagningsforsvar, clinch, positionering og kontrol på gulvet.",
+      "Gennem tekniske øvelser, samarbejde og situationsbaseret brydning lærer du at udnytte timing, bevægelse og teknik frem for ren styrke. Holdet er for både begyndere og øvede."
+    ],
+    "forWho": [
+      "Dig, der vil blive en bedre MMA-kæmper",
+      "Dig, der vil lære effektiv brydning",
+      "Dig, der vil forbedre styrke og kropskontrol",
+      "Dig, der vil udfordres fysisk og teknisk"
+    ]
+  },
+  {
+    "id": "kondition",
+    "slug": "kondition",
+    "name": "Muay Thai Cardio",
+    "short": "Høj puls og styrke med thaiboksning – uden hård kontakt.",
+    "audience": "Voksne · ingen erfaring nødvendig",
+    "level": "Alle niveauer",
+    "image": null,
+    "imageHint": "Cardio-hold med pads og høj puls",
+    "seoTitle": "Muay Thai Cardio i Esbjerg – kampsportsfitness",
+    "seoDescription": "Højintensiv træning med elementer fra thai- og kickboksning. Kondition, styrke og fedtforbrænding – uden hård kontakt. For alle niveauer.",
+    "intro": "Muay Thai Cardio er et højintensivt hold med fokus på kondition, udholdenhed og styrke. Vi bruger elementer fra thai- og kickboksning til at øge din fysiske form på den fede måde.",
+    "body": [
+      "Holdet er åbent for alle – uanset om du er kæmper, motionist eller bare vil smide et par kilo og komme i god form. Det kræver ingen erfaring, og der er ingen kamp eller hård kontakt.",
+      "Under kondition hører også Cardio & Pads om tirsdagen, hvor høj puls kombineres med arbejde på pads."
+    ],
+    "forWho": [
+      "Bedre kondition og fedtforbrænding",
+      "Helkropstræning med høj intensitet",
+      "Sjov træning i et stærkt fællesskab",
+      "En introduktion til muay thai uden kamp"
+    ]
+  },
+  {
+    "id": "kamp",
+    "slug": "kamphold-sparring",
+    "name": "Kamphold, sparring & open mat",
+    "short": "For dig, der går kampe – eller vil have ekstra måttetid.",
+    "audience": "Øvede · kamphold kun efter aftale",
+    "level": "Øvede / efter aftale",
+    "image": "/images/hold/kamp.webp",
+    "imageHint": "Sparring i ringen",
+    "seoTitle": "Kamphold, sparring og open mat – Esbjerg Fightcenter",
+    "seoDescription": "Kamphold i MMA, Muay Thai, K-1 og boksning, sparring om lørdagen og open mat flere gange om ugen i Esbjerg Fightcenter.",
+    "intro": "Her samler vi træningen for dig, der vil mere end almindelig holdtræning: kamphold for aktive kæmpere, kontrolleret sparring og open mat, hvor du træner frit med dine træningspartnere.",
+    "body": [
+      "Kampholdene er for udøvere, der går kampe eller har planer om det. Der stilles høje krav til fremmøde, fokus og ansvarlighed. Optagelse sker kun efter aftale med Danny Lauvik Mathiasen – på boksekampholdet også med Ikbar Wajid.",
+      "Sparring om lørdagen starter med fælles opvarmning, og der sparres primært i MMA, Muay Thai, K-1 og No-Gi Jiu-Jitsu efter de regler, man aftaler. Sparring er et værktøj til læring – ikke en kamp om at vinde. Medbring eget sparringsudstyr (16 oz handsker over 70 kg).",
+      "Open Mat er et åbent pas uden fast program. En træner er til stede og åbner træningen, men du arbejder selv med det, du har brug for."
+    ],
+    "forWho": [
+      "Aktive kæmpere i MMA, Muay Thai, K-1 og boksning",
+      "Øvede, der vil teste deres færdigheder",
+      "Motiverede medlemmer, der vil have ekstra træningstid"
+    ]
+  },
+  {
+    "id": "boern",
+    "slug": "boern",
+    "name": "Børn & unge",
+    "short": "Tumlinge 3–6 år og juniorhold fra 7 år.",
+    "audience": "3–6 år med forælder · 7 år og op",
+    "level": "Ingen erfaring nødvendig",
+    "image": "/images/hold/boern.webp",
+    "imageHint": "Juniorhold i gang med træning",
+    "page": "/boern/"
+  },
+  {
+    "id": "kvinder",
+    "slug": "kvinder",
+    "name": "Kvindehold",
+    "short": "Kampsport, styrke og selvtillid – kun for kvinder.",
+    "audience": "Kvinder i alle aldre · ingen erfaring nødvendig",
+    "level": "Alle niveauer",
+    "image": null,
+    "imageHint": "Kvindeholdet til træning",
+    "page": "/kvinder/"
+  }
+]

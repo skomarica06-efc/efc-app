@@ -1,0 +1,177 @@
+{
+  "name": "Esbjerg Fightcenter",
+  "short": "EFC",
+  "url": "https://esbjergfightcenter.dk",
+  "address": {
+    "street": "Storegade 225",
+    "zip": "6705",
+    "city": "Esbjerg Ø"
+  },
+  "email": "esbjergfightcenter@gmail.com",
+  "signupUrl": "https://myfightbook.com/",
+  "_signupNote": "TODO: Skift til det direkte link til klubbens side på MyFightBook, når formanden har bekræftet det.",
+  "social": {
+    "instagram": "https://www.instagram.com/esbjergfightcenter/",
+    "facebook": "https://www.facebook.com/groups/746968678771433",
+    "youtube": "https://www.youtube.com/channel/UCCLvW81AZI4blvvN_fiZ_Nw"
+  },
+  "stats": [
+    {
+      "value": "160+",
+      "label": "medlemmer"
+    },
+    {
+      "value": "25+",
+      "label": "ugentlige hold"
+    },
+    {
+      "value": "15+",
+      "label": "erfarne trænere"
+    },
+    {
+      "value": "0 kr.",
+      "label": "i indmeldelse"
+    }
+  ],
+  "priser": {
+    "indmeldelse": "0 kr.",
+    "frit": {
+      "label": "Frit medlemskab",
+      "price": 250,
+      "text": "Adgang til alle hold. Dine børn på 14 år eller derunder træner gratis med."
+    },
+    "liste": [
+      {
+        "label": "3–6 år",
+        "price": 50
+      },
+      {
+        "label": "7–14 år",
+        "price": 77
+      },
+      {
+        "label": "15–18 år",
+        "price": 150
+      },
+      {
+        "label": "Kvindehold",
+        "price": 150,
+        "note": "Giver kun adgang til kvindeholdet om mandagen. Vil du træne på andre hold, skal du have frit medlemskab."
+      },
+      {
+        "label": "Frit medlemskab",
+        "price": 250,
+        "note": "Alle hold. Egne børn på 14 år eller derunder træner gratis."
+      }
+    ],
+    "udmeldelse": "Ved udmeldelse betaler du for den indeværende måned og den efterfølgende måned.",
+    "proeve": "Første uge er gratis."
+  },
+  "testimonials": [
+    {
+      "quote": "Jeg startede for at komme i form, men blev hængende på grund af fællesskabet. Træningen er hård, men altid motiverende og fyldt med god energi.",
+      "name": "Benjamin T.",
+      "role": "Medlem"
+    }
+  ],
+  "vaerdier": [
+    "Respekt",
+    "Selvdisciplin",
+    "Ansvar",
+    "Fair play",
+    "Ydmyghed"
+  ],
+  "kultur": [
+    "Alle føler sig velkomne og trygge",
+    "Læring og personlig udvikling er i fokus",
+    "Fejl ses som en del af udviklingen",
+    "Samarbejde vægtes højere end intern konkurrence"
+  ],
+  "faciliteter": [
+    "Ca. 600 m² med højt til loftet",
+    "To måttearealer",
+    "Bur og ring",
+    "Omklædning til både piger og drenge",
+    "Toiletter og bad",
+    "Et lille køkken"
+  ],
+  "bestyrelse": [
+    {
+      "name": "Danny Lauvik Mathiasen",
+      "role": "Formand"
+    },
+    {
+      "name": "Ikbar Wajid",
+      "role": "Næstformand"
+    },
+    {
+      "name": "Nicolai Kubel Olesen",
+      "role": "Bestyrelsesmedlem"
+    },
+    {
+      "name": "Jeff Tofte",
+      "role": "Bestyrelsesmedlem"
+    },
+    {
+      "name": "Mikkel Lindskov",
+      "role": "Bestyrelsesmedlem"
+    },
+    {
+      "name": "Peter Hartvigsen",
+      "role": "Bestyrelsesmedlem"
+    },
+    {
+      "name": "Babak Karimi",
+      "role": "Bestyrelsesmedlem"
+    },
+    {
+      "name": "Stephan Nielsen",
+      "role": "Ekstern kasserer"
+    }
+  ],
+  "vedtaegterUrl": null,
+  "partnere": [
+    {
+      "name": "Skjoldbo",
+      "type": "Fast samarbejde",
+      "text": "Skjoldbo er et forsorgshjem for unge hjemløse i alderen 18–30 år. Skjoldbo trykker vores EFC-tøj – T-shirts, bluser, hoodies og træningsshorts – hvilket giver meningsfulde arbejdsopgaver. Vi donerer glemt træningstøj til Skjoldbo, og de unge, der bor der, får gratis medlemskab af klubben, så længe de bor på forsorgshjemmet.",
+      "url": "https://www.skjoldbo.nu/"
+    },
+    {
+      "name": "Middelfart Sparekasse – Esbjerg-Fanø",
+      "type": "Donation",
+      "text": "Donerede 20.000 kr. til klubben i december 2026."
+    },
+    {
+      "name": "CSB Island Entertainment",
+      "type": "Donation",
+      "text": "Donerede 5.000 kr. til klubbens nye lokaler i 2026."
+    }
+  ],
+  "youtubeVideos": [
+    {
+      "id": "godP9Epaxwc",
+      "title": "Esbjerg Fight Night 2 – stemningsvideo"
+    },
+    {
+      "id": "hTD_GpLI3y8",
+      "title": "FG Fightnight – et indblik i fightdagen"
+    },
+    {
+      "id": "UkeY-Wfl26Q",
+      "title": "EFC's første fighter-event – en sand succes"
+    },
+    {
+      "id": "N2VRvrArTOQ",
+      "title": "Bobby – en erfaren fighter i EFC"
+    },
+    {
+      "id": "eMY33xC-y6Q",
+      "title": "Johnny – en erfaren fighter i EFC"
+    },
+    {
+      "id": "BUjCI2yEv4A",
+      "title": "Kærlighed ved første spark"
+    }
+  ]
+}
